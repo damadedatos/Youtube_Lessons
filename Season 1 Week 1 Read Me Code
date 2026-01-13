@@ -1,0 +1,130 @@
+## Hi there 👋 I’m Cindy (DamaDeDatos)
+
+<!--
+HOW TO USE THIS README (hidden):
+1) Copy/paste into your GitHub Profile README (repo named exactly your username).
+2) Replace placeholders like [Your Link] and [Project Repo Link].
+3) Delete any sections you don’t want—shorter is usually better.
+TIP: Anything inside <!--  --> is hidden (only you see it in the file).
+-->
+
+**Data Scientist | Data Analyst | Data Engineer**  
+I build reliable data pipelines, uncover insights, and ship ML-ready solutions.
+
+<!--
+BEGINNER TIP:
+Keep your headline + 1 sentence value statement easy to scan.
+Recruiters spend ~10 seconds on first pass.
+-->
+
+---
+
+### 🚀 What I’m working on
+- Building end-to-end projects: **ingest → transform → analyze/model → communicate**
+- Creating reproducible repos with clear docs, tests, and automation
+- Sharing learnings through short tutorials and walkthroughs
+
+<!--
+CUSTOMIZE:
+Replace with 3–5 bullets that match what you want to be hired for.
+Use verbs: building, shipping, improving, automating, analyzing.
+-->
+
+---
+
+### 🧰 Tech Stack
+**Languages:** Python, SQL  
+**Analytics:** Pandas, NumPy, Jupyter, data visualization  
+**Data Engineering:** Spark/Databricks (optional), Delta Lake (optional), ETL/ELT, data quality checks  
+**ML:** scikit-learn, feature engineering, model evaluation  
+**Tools:** Git/GitHub, GitHub Actions (CI), Docker (optional)
+
+<!--
+BEGINNER TIP:
+Only list tools you can confidently explain in an interview.
+“Optional” = remove if you don’t use it yet.
+-->
+
+---
+
+### 📌 Featured Projects
+<!--
+INSTRUCTIONS:
+Pin 3–6 repos on your profile (Customize profile → Pins).
+For each project, include:
+- what it does (1 line)
+- stack (short)
+- impact/outcome (measurable if possible)
+- link
+-->
+
+**1) [Project Title]** — [One-line value statement]  
+- **Stack:** [Python, SQL, Spark, etc.]  
+- **Outcome:** [What changed / what you proved / what you built]  
+- **Repo:** [Project Repo Link]
+
+**2) [Project Title]** — [One-line value statement]  
+- **Stack:** [...]  
+- **Outcome:** [...]  
+- **Repo:** [...]
+
+**3) [Project Title]** — [One-line value statement]  
+- **Stack:** [...]  
+- **Outcome:** [...]  
+- **Repo:** [...]
+
+<!--
+EXAMPLES OF STRONG “Outcome” LINES:
+- “Built an incremental ingestion pipeline with dedup + logging to improve reliability.”
+- “Created a KPI dashboard that tracks retention and cohort performance.”
+- “Trained and evaluated baseline models; documented tradeoffs and next steps.”
+-->
+
+---
+
+### 📊 What I do (by role)
+**Data Science:** modeling, evaluation, NLP (if applicable), experimentation support  
+**Data Analytics:** EDA, KPI design, dashboards, stakeholder-friendly storytelling  
+**Data Engineering:** ingestion pipelines, schemas, testing, orchestration concepts
+
+<!--
+BEGINNER TIP:
+This section helps you show range without looking unfocused.
+If you want ONE role, keep only that subsection.
+-->
+
+---
+
+### 🤝 Collaboration
+I’m open to collaborating on:
+- beginner-friendly open source contributions
+- data projects with real datasets
+- documentation and testing improvements
+
+<!--
+BEGINNER TIP:
+Doc + tests are excellent “first PR” contributions and signal professionalism.
+-->
+
+---
+
+### 📫 How to reach me
+- **LinkedIn:** [Your LinkedIn Link]
+- **YouTube:** [Your YouTube Link]
+- **Email (optional):** [Your Email or “DM me on LinkedIn”]
+
+<!--
+SAFETY TIP:
+If you don’t want spam, skip email and use LinkedIn.
+-->
+
+---
+
+### ⭐ Extras
+- Currently learning: [dbt / Spark optimizations / MLOps / etc.]
+- Interests: [NLP, fintech, healthcare, beauty data, etc.]
+
+<!--
+BEGINNER TIP:
+Keep this short. It’s here to show personality + direction, not a full bio.
+-->
